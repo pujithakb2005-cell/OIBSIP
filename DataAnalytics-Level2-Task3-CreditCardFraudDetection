@@ -1,0 +1,20 @@
+# Credit Card Fraud Detection
+
+## Objective
+To detect fraudulent credit card transactions using machine learning.
+
+## Dataset
+284,807 transactions, out of which only 492 are fraud (0.17%).
+
+## Models Used
+- Logistic Regression
+- Random Forest
+
+## Result
+Random Forest performed better. With threshold 0.1:
+- Precision: 0.854
+- Recall: 0.800
+- F1-Score: 0.846
+
+## Conclusion
+V14, V10 and V17 are the most important features for fraud detection.
